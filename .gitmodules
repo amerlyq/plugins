@@ -390,3 +390,9 @@
 [submodule "zsh/fzf-tab"]
 	path = zsh/fzf-tab
 	url = https://github.com/aloxaf/fzf-tab
+[submodule "nvim/all/lazydev.nvim"]
+	path = nvim/all/lazydev.nvim
+	url = https://github.com/folke/lazydev.nvim
+[submodule "mpv/mpv-lua-stubs"]
+	path = mpv/mpv-lua-stubs
+	url = https://github.com/Yukari0201/mpv-lua-stubs
