@@ -396,3 +396,15 @@
 [submodule "mpv/mpv-lua-stubs"]
 	path = mpv/mpv-lua-stubs
 	url = https://github.com/Yukari0201/mpv-lua-stubs
+[submodule "nvim/all/nui.nvim"]
+	path = nvim/all/nui.nvim
+	url = https://github.com/MunifTanjim/nui.nvim
+[submodule "nvim/all/mega.cmdparse"]
+	path = nvim/all/mega.cmdparse
+	url = https://github.com/ColinKennedy/mega.cmdparse
+[submodule "nvim/all/mega.logging"]
+	path = nvim/all/mega.logging
+	url = https://github.com/ColinKennedy/mega.logging
+[submodule "nvim/all/avante.nvim"]
+	path = nvim/all/avante.nvim
+	url = https://github.com/avante-corp/avante.nvim
