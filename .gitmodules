@@ -408,3 +408,6 @@
 [submodule "nvim/all/avante.nvim"]
 	path = nvim/all/avante.nvim
 	url = https://github.com/avante-corp/avante.nvim
+[submodule "nvim/all/rustaceanvim"]
+	path = nvim/all/rustaceanvim
+	url = https://github.com/mrcjkb/rustaceanvim
